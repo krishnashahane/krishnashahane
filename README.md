@@ -102,9 +102,6 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 - Building AI apps/tools
 - AI research
 
-## Contribution Activity
-![Contribution Graph](https://ghchart.rshah.org/409ba5/krishnashahane)
-
 # Connect
 
 [![X](https://img.shields.io/badge/@krishnashahane_-000000?style=flat&logo=x&logoColor=white)](https://x.com/krishnashahane_)
