@@ -30,6 +30,7 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 # ⚡ Shipped Projects
 
 - 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks
+- 🗃️ [Textsnapy](https://github.com/krishnashahane/Textsnapy) - Lock a word in place, auto-cut the surrounding footage, and export HD social videos
 - 🎬 [Motioncraft](https://github.com/krishnashahane/motioncraft) - A non-linear video editor
 - 🎞️ [Deck](https://github.com/krishnashahane/deck) - Local-first slides, built for teams
 - 📊 [Grid](https://github.com/krishnashahane/grid) - Powerful spreadsheets, private by design
@@ -67,7 +68,8 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 
 # Legacy Work
 
-- 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks.
+- 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks
+- 🗃️ [Textsnapy](https://github.com/krishnashahane/Textsnapy) - Lock a word in place, auto-cut the surrounding footage, and export HD social videos
 - 🎬 [Motioncraft](https://github.com/krishnashahane/motioncraft) - A non-linear video editor
 - 🛡️ [Agent Trust Firewall](https://github.com/krishnashahane/agent-trust-firewall) - Runtime security layer that verifies and controls AI-agent actions
 - 🛡️ [Sentinel](https://github.com/krishnashahane/sentinel) - Predictive AI that forecasts network attacks before they happen
