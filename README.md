@@ -32,7 +32,7 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 - 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks
 - 🎬 [Motioncraft](https://github.com/krishnashahane/motioncraft) - A non-linear video editor
 - 🎞️ [Deck](https://github.com/krishnashahane/deck) - Local-first slides, built for teams
-- 📊 [Grid](https://github.com/krishnashahane/grid) -
+- 📊 [Grid](https://github.com/krishnashahane/grid) - Powerful spreadsheets, private by design
 - 📝 [Scribe](https://github.com/krishnashahane/Scribe) - Edit Documents like word
 - 🌌 [Genesis](https://github.com/krishnashahane/Genesis) - The Operating System for Autonomous AI Agents
 - 🧬 [Cortex](https://github.com/krishnashahane/cortex) - Autonomous Multi-Agent ML Research Scientist
