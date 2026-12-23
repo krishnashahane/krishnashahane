@@ -29,6 +29,7 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 
 # ⚡ Shipped Projects
 
+- 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks.
 - 🌌 [Genesis](https://github.com/krishnashahane/Genesis) - The Operating System for Autonomous AI Agents
 - 🧬 [Cortex](https://github.com/krishnashahane/cortex) - Autonomous Multi-Agent ML Research Scientist
 - 🐙 [github world](https://github.com/krishnashahane/GitHub-World) - Explore an interactive 3D city, fly between buildings, and discover developers from around the world
@@ -62,6 +63,7 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 
 # Legacy Work
 
+- 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks.
 - 🛡️ [Agent Trust Firewall](https://github.com/krishnashahane/agent-trust-firewall) - Runtime security layer that verifies and controls AI-agent actions
 - 🛡️ [Sentinel](https://github.com/krishnashahane/sentinel) - Predictive AI that forecasts network attacks before they happen
 - 🏗️ [Permit AI](https://github.com/krishnashahane/permit-ai) - AI-powered pre-checks that analyze building plans for permit compliance in seconds
