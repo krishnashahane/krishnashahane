@@ -31,6 +31,7 @@ I'm a self-taught programmer who loves solving real-world problems by building s
 
 - 🪂 [Freeskydive](https://github.com/krishnashahane/freeskydive) - Talk to your computer and it clicks
 - 🎬 [Motioncraft](https://github.com/krishnashahane/motioncraft) - A non-linear video editor
+- 📊 [Deck](https://github.com/krishnashahane/deck) - Local-first slides, built for teams
 - 🌌 [Genesis](https://github.com/krishnashahane/Genesis) - The Operating System for Autonomous AI Agents
 - 🧬 [Cortex](https://github.com/krishnashahane/cortex) - Autonomous Multi-Agent ML Research Scientist
 - 🐙 [github world](https://github.com/krishnashahane/GitHub-World) - Explore an interactive 3D city, fly between buildings, and discover developers from around the world
